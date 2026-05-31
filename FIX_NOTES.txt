@@ -1,0 +1,19 @@
+SmartTransit EMS - Fixed Version Notes
+
+City name kept as: ABC City
+
+Main fixes applied:
+1. App startup now loads/saves Fleet, Routes, and Trips instead of only routes.
+2. If saved routes are missing usable stops, the app reseeds valid ABC City demo routes automatically.
+3. Added default ABC City vehicles so Trip Scheduler has active vehicles on first launch.
+4. Added default scheduled trips so Driver/Dispatcher/Admin trip views are not empty.
+5. Fixed Route serialization/deserialization so saved routes keep stop names, coordinates, shelter data, and distances.
+6. Fixed Trip Scheduler route/vehicle selectors and added Start, End, and Cancel trip buttons.
+7. Trips are now saved after schedule/start/end/cancel actions.
+8. Fixed Route Builder remove-stop crash/compile issue by using DynamicArray::remove().
+9. Dispatch Console now shows real app data from routes, fleet, and trips, with priority colors and 10-second auto refresh.
+10. Live Map already uses ABC City and refreshes every 5 seconds; default fleet now makes it useful immediately.
+
+Important:
+- Rebuild the project in Qt Creator / CMake after opening this fixed folder.
+- I could not produce a new executable in this environment because Qt6 development libraries are not installed here.

@@ -1,0 +1,29 @@
+Driver + CSV export fixes applied
+
+1. Driver dashboard now shows the required Driver role view:
+   - My Assigned Vehicle
+   - My Current Route
+   - My Trips Today
+   - Fuel / Efficiency Stats
+   - Incident Report Button
+   - Clock In / Clock Out Button
+   - Live Position read-only card/map access
+
+2. Driver navigation is restricted:
+   - Driver can open My Trips Today with Start Trip / End Trip only.
+   - Driver can open read-only Live Position.
+   - Driver can open read-only Vehicle Status.
+   - Driver no longer opens editable Fleet Management.
+   - Driver still cannot create routes, dispatch vehicles, manage staff, edit fleet data, or access reports.
+
+3. TripSchedulerWindow driver mode was tightened:
+   - Button names are now Start Trip and End Trip.
+   - Schedule form is disabled/hidden for Driver.
+   - Cancel is hidden for Driver.
+
+4. CSV export was fixed:
+   - Export CSV now automatically creates a reports/ folder if missing.
+   - It writes a timestamped CSV file like reports/report_export_YYYYMMDD_HHMMSS.csv.
+   - The success popup shows the exact file path.
+
+City name remains ABC City.

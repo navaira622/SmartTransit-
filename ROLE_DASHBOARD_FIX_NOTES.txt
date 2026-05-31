@@ -1,0 +1,38 @@
+ROLE DASHBOARD FIX NOTES
+
+City name kept as: ABC City
+
+What was added/fixed:
+1. Role-specific Main Dashboard
+   - Admin now opens an Admin Control Center with Fleet, Staff, Routes, Trips, Payments/Reports, Maintenance and system monitoring cards.
+   - Driver now opens a Driver Dashboard with My Assigned Vehicle, My Current Route, My Trips Today, Live Position, Clock In/Out, Report Incident and Vehicle Status.
+   - Dispatcher now opens a Dispatch Operations dashboard with Live Dispatch Console, Available Vehicles, Live Map, Trip Monitor and priority queue summary.
+
+2. Role-based navigation permissions
+   - Driver only sees allowed driver modules: Dashboard, My Trips Today, Live Position, Vehicle Status.
+   - Dispatcher only sees operational modules: Dispatch Console, Live Map, Trip Monitor, Available Fleet, Routes View.
+   - Admin sees every module.
+
+3. Driver trip mode
+   - Driver can Start Trip and End Trip.
+   - Driver cannot schedule or cancel trips.
+   - Scheduling fields are read-only/disabled for Driver.
+
+4. Dispatcher trip mode
+   - Dispatcher can monitor trips but not create them from Trip Scheduler.
+   - Dispatcher should use Dispatch Console for assignment and emergency handling.
+
+5. Dispatch Console
+   - Added Emergency Dispatch button.
+   - Emergency dialog accepts incident/location details.
+   - Emergency request is inserted at top as CRITICAL.
+   - Existing manual override dispatch remains available.
+
+6. Manual/spec alignment
+   - Dashboard follows the required role flows:
+     Driver: Login -> Driver Dashboard -> Assigned Vehicle -> Start Trip -> End Trip -> Report Issues
+     Admin: Login -> Admin Dashboard -> Manage Everything -> Monitor System -> Generate Reports
+     Dispatcher: Login -> Dispatch Console -> View Live Map -> Assign Vehicle -> Monitor Trips -> Handle Emergency
+
+Build note:
+Qt6 is not installed in this sandbox, so I could not compile the executable here. Open this folder in Qt Creator with Qt 6 and rebuild.
